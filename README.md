@@ -4,30 +4,34 @@ The source repository of static website for Apache Fory™: https://github.com/a
 
 ## Installation
 
-```
-$ yarn
+Use Node.js 22 or later and install the dependencies from the lockfile.
+
+```bash
+npm ci
 ```
 
 ### Local Development
 
-```
-$ yarn start
+```bash
+npm run start-dev
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+The development server picks up most edits automatically. Use `npm run start-zh` to preview the Chinese site.
 
 ### Build
 
-```
-$ yarn build
+Run the build in an environment with Bash and Git available.
+
+```bash
+npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+Run `npm run serve` to preview the static files in `build/`. The shortcut `npm start` builds and serves the site in one step. Rebuild to see later edits.
 
 ### Release doc version
 
-```
-yarn docusaurus docs:version xxxx
+```bash
+npm run docusaurus -- docs:version xxxx
 ```
 
 > **Note:** This command also versions i18n docs automatically by copying  
